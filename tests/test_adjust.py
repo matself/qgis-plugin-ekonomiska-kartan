@@ -18,7 +18,7 @@ class FakeSettings(dict):
 
 def test_sheet_stem_from_layer_sources():
     stem = "133_3b9i72_0_b2"
-    assert adjust.sheet_stem(rf"C:\data\{stem}.tif") == stem
+    assert adjust.sheet_stem(Path("data") / f"{stem}.tif") == stem  # native separators
     assert adjust.sheet_stem(f"/data/{stem}_fixed.vrt") == stem
     assert adjust.sheet_stem(f"/data/{stem}_adjusted.vrt|layername=x") == stem
     assert adjust.sheet_stem("/data/133_3e1h-i2h-i71_0_b2.tif") == "133_3e1h-i2h-i71_0_b2"

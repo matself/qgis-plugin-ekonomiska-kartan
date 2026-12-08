@@ -20,3 +20,13 @@ def test_class_factory_and_lifecycle():
     plugin = classFactory(get_iface())
     plugin.initGui()
     plugin.unload()
+
+
+def test_grid_layer_for_a_map_without_extent():
+    from qgis.core import QgsRectangle
+
+    from ekonomiska_kartan import gridlayer
+
+    layer = gridlayer.update_layer(QgsRectangle())  # empty project: the canvas extent is null
+    assert layer.featureCount() == 0
+    gridlayer.remove_layer()

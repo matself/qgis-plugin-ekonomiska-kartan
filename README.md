@@ -2,7 +2,7 @@
 
 # Geodata: Ekonomiska kartan (Lantmäteriet)
 
-> **Experimental pre-release (0.1.0).** Expect rough edges; please report problems in the
+> **Experimental pre-release (0.2.0).** Expect rough edges; please report problems in the
 > [issue tracker](https://github.com/matself/qgis-plugin-ekonomiska-kartan/issues).
 
 *Svensk steg-för-steg-handledning: [HANDLEDNING.md](HANDLEDNING.md).*
@@ -79,7 +79,7 @@ open an issue.
 
 ## Install
 
-Download `ekonomiska_kartan-0.1.0-experimental.zip` from the
+Download `ekonomiska_kartan-0.2.0-experimental.zip` from the
 [Releases](https://github.com/matself/qgis-plugin-ekonomiska-kartan/releases) page and use
 *Plugins > Manage and Install Plugins > Install from ZIP*. Tick *Show also experimental plugins*
 if you install through the plugin repository instead.
@@ -100,7 +100,7 @@ New-Item -ItemType Junction `
 Build an installable zip:
 
 ```bash
-python scripts/build_zip.py   # -> dist/ekonomiska_kartan-0.1.0-experimental.zip
+python scripts/build_zip.py   # -> dist/ekonomiska_kartan-0.2.0-experimental.zip
 ```
 
 ## Qt5 / Qt6 compatibility rules

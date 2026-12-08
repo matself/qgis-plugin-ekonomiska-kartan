@@ -82,7 +82,9 @@ def update_layer(bbox):
         QgsProject.instance().addMapLayer(layer)
 
     args = (bbox.xMinimum(), bbox.yMinimum(), bbox.xMaximum(), bbox.yMaximum())
-    if grid.count_in_bbox(*args) <= MAX_SHEETS:
+    if bbox.isNull():  # a map that has not shown anything yet has no extent
+        names, bounds = [], None
+    elif grid.count_in_bbox(*args) <= MAX_SHEETS:
         names, bounds = grid.rutor_in_bbox(*args), grid.ruta_bounds
     else:
         names, bounds = grid.storrutor_in_bbox(*args), grid.storruta_bounds

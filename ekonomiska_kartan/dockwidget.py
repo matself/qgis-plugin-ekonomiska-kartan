@@ -334,7 +334,7 @@ class EkonomiskaKartanDockWidget(QDockWidget):
         self._search(gridlayer.canvas_bbox_3021(self.canvas))
 
     def _search(self, bbox):
-        rutor = grid.rutor_in_bbox(
+        rutor = [] if bbox.isNull() else grid.rutor_in_bbox(
             bbox.xMinimum(), bbox.yMinimum(), bbox.xMaximum(), bbox.yMaximum()
         )
         if not rutor:
