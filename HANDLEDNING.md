@@ -5,7 +5,7 @@ Med det här tillägget hämtar du inskannade blad ur Lantmäteriets *Ekonomiska
 
 ## Installera
 
-1. Hämta `ekonomiska_kartan-0.2.0-experimental.zip` under *Releases* på GitHub.
+1. Hämta `ekonomiska_kartan-1.0.0.zip` under *Releases* på GitHub.
 2. I QGIS: **Tillägg > Hantera och installera tillägg > Installera från ZIP**, välj filen.
 3. Klicka på tilläggets ikon i verktygsfältet. Panelen öppnas till höger.
 
